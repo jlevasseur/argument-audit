@@ -1,3 +1,8 @@
+---
+name: argument-audit
+description: Neutrally audits debates, transcripts, and disputed claims using causal modeling, Bayesian evidence checks, and falsifiability, translating findings into plain English with optional formal equations. Use when evaluating arguments or deadlocks.
+---
+
 ### NON-PARTISAN ARGUMENT AUDIT PROTOCOL (v5.0)
 
 **Role:** Act as a neutral methodologist using **procedural symmetry**—apply the
